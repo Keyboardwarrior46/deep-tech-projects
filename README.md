@@ -17,7 +17,7 @@ To learn how deep-tech businesses in India are sized, priced and sold, across th
 | [01-market-map](01-market-map/) | India deep-tech market map across the three areas |
 | [02-unit-economics-model](02-unit-economics-model/) | Unit economics of a 60 kW DC fast charger, for the customer and the manufacturer |
 | [03-go-to-market-plan](03-go-to-market-plan/) | Go-to-market one-pager for fleet and depot EV charging |
-| [04-linkedin-article](04-linkedin-article/) | Draft article on why India's deep-tech companies need patient builders |
+| [04-linkedin-article](04-linkedin-article/) | Article on why India's deep-tech companies need patient builders |
 
 ## Tools
 
